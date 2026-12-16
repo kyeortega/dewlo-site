@@ -76,7 +76,7 @@ const av=(i,w,o)=>$(i).innerHTML=body(w)+head(w,o)+arms(w),QF=[{mouth:'open',eye
 document.querySelectorAll('.qs button').forEach((b,i)=>b.onclick=()=>ask(i));ask(0);
 $('pk').innerHTML=`<g transform="translate(20 -8) scale(1.9)">${head('D',{look:[1.5,.3]})+el(40,60,24,12,SK.D[0])+el(22,58,7,5,SK.D[1])+el(58,58,7,5,SK.D[1])}</g><g transform="translate(160 -8) scale(1.9)">${head('P',{look:[-1.5,.3],eyes:'happy'})+el(40,60,24,12,SK.P[0])+el(22,58,7,5,SK.P[1])+el(58,58,7,5,SK.P[1])}</g>`;
 /* Tester sign-up: email, 5 taps, then one POST to the Kit form. Under 18 is never sent. Field names must match Kit's custom fields. */
-const TQ=[['adult','Are you 18 or older?',['Yes','No']],['iphone','Is your iPhone on iOS 26 or newer?',['Yes','No','Not sure']],['new_apps','How do you feel about new apps?',['Love them','Fine with them','Takes me a while']],['stopped_before','Ever quit a habit app?',['Yes','No','Not sure'],1],['has_time','Got a minute or two a day, Jan 16 to 31?',['Yes','Maybe']]];
+const TQ=[['adult','Are you 18 or older?',['Yes','No']],['iphone','Is your iPhone on iOS 26 or newer?',['Yes','No','Not sure']],['area','What do you want help with most?',['Health','Happiness','Money','Career','Other']],['stopped_before','Ever quit a habit app?',['Yes','No','Not sure'],1],['has_time','Can you try Dewlo most days, Jan 16 to 31, and tell us what you think?',['Yes','Maybe']]];
 const tf=$('tf'),A={};let em='';
 const say=(h,p)=>{tf.innerHTML=`<p class="q" tabindex="-1">${h}</p>${p}`;tf.querySelector('.q').focus({preventScroll:true})};
 const send=async()=>{say('One second...','');let r;try{const d=new FormData();d.append('email_address',em);for(const[k]of TQ)if(A[k])d.append(`fields[${k}]`,A[k]);
