@@ -1,0 +1,18 @@
+/* Shared glass look for Support, Privacy and Wallpapers */
+:root{color-scheme:light;--glass:linear-gradient(130deg,#ffffffd9,#ffffff94);--rim:1px solid #ffffffd9;--sh:0 14px 40px #19395717,inset 0 1px 0 #fff9;--blur:blur(20px) saturate(125%)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;overflow-x:hidden;color:#13284a;font:17px/1.55 'DM Sans',system-ui,sans-serif;background:radial-gradient(ellipse 70% 520px at 96% 420px,#ffe9d6d9,transparent 70%),radial-gradient(ellipse 70% 600px at 0 1100px,#ffeadbb8,transparent 70%),linear-gradient(#c6e4ff 0,#dbeeff 380px,#eaf3fc 900px)}
+a{color:inherit}h1,h2{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:800;letter-spacing:-.035em;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(42px,10.5vw,64px);margin:44px 0 12px;text-align:center}h2{font-size:23px;margin:0 0 6px}p{margin:0 0 12px;color:#334867}
+.w{max-width:960px;margin:0 auto;padding:0 20px}
+header{padding-top:14px}header .w{display:flex;justify-content:space-between;align-items:center;width:calc(100% - 32px);max-width:920px;padding:8px 9px 8px 24px;border-radius:99px}header img{width:98px;height:auto;display:block}
+header .w,section,.wall{background:var(--glass);border:var(--rim);box-shadow:var(--sh);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}
+.b{background:#ff5a3c;color:#13284a;font-weight:700;text-decoration:none;border-radius:99px;padding:10px 18px;font-size:15px}
+main{width:100%;max-width:680px;margin:0 auto;padding:0 20px;flex:1}.i{text-wrap:balance;font-size:19px;margin-bottom:24px;text-align:center}.i.long{text-align:left;font-size:18px}.date{text-align:center;font-size:15px}
+section{border-radius:28px;padding:22px 24px;margin-bottom:14px}section p:last-child{margin:0}
+.wall{border-radius:36px;padding:20px;margin:0 0 18px}.wall img{display:block;width:100%;height:auto;max-width:300px;margin:0 auto;border-radius:32px;box-shadow:0 16px 36px #13284a30}.wall a{display:block;text-align:center;margin:18px auto 2px;max-width:300px;font-size:17px;padding:13px}
+.dusk{height:470px;margin-top:20px;flex:none;background:url(pond-evening.svg) 50% 100%/max(1300px,100%) auto no-repeat,linear-gradient(#eaf3fc00,#dcc3dd 90px,#f3c2b9 190px,#ffb796 270px,#ffce84 330px)}
+@media(max-width:759px){.dusk{height:390px;background-position:78% 100%,0 0}}
+footer{background:#13284a;color:#d5e5f7;font-size:14px;padding:26px 0 34px}footer p{color:inherit}footer a{margin-right:14px}
+a:focus-visible{outline:3px solid #13284a;outline-offset:3px}footer a:focus-visible{outline-color:#fff}
+@media(prefers-reduced-transparency:reduce){header .w,section,.wall{background:#f6fbff;-webkit-backdrop-filter:none;backdrop-filter:none}}
