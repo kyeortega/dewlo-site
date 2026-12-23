@@ -13,6 +13,6 @@ section{border-radius:28px;padding:22px 24px;margin-bottom:14px}section p:last-c
 .wall{border-radius:36px;padding:20px;margin:0 0 18px}.wall img{display:block;width:100%;height:auto;max-width:300px;margin:0 auto;border-radius:32px;box-shadow:0 16px 36px #13284a30}.wall a{display:block;text-align:center;margin:18px auto 2px;max-width:300px;font-size:17px;padding:13px}
 .dusk{height:470px;margin-top:20px;flex:none;background:url(pond-evening.svg) 50% 100%/max(1300px,100%) auto no-repeat,linear-gradient(#eaf3fc00,#dcc3dd 90px,#f3c2b9 190px,#ffb796 270px,#ffce84 330px)}
 @media(max-width:759px){.dusk{height:390px;background-position:78% 100%,0 0}}
-footer{background:#13284a;color:#d5e5f7;font-size:14px;padding:26px 0 34px}footer p{color:inherit}footer a{margin-right:14px}
+footer{background:#13284a;color:#d5e5f7;font-size:14px;padding:26px 0 34px}footer p{color:inherit}footer a{margin-right:14px}.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 16px;margin-top:12px}.foot nav{order:-1;flex:0 0 100%;display:flex;justify-content:center;gap:14px}.foot nav a{margin:0}@media(min-width:620px){.foot nav{order:0;flex:0 1 auto}.foot>span{flex:1}.foot>span:last-child{text-align:right}}
 a:focus-visible{outline:3px solid #13284a;outline-offset:3px}footer a:focus-visible{outline-color:#fff}
 @media(prefers-reduced-transparency:reduce){header .w,section,.wall{background:#f6fbff;-webkit-backdrop-filter:none;backdrop-filter:none}}
