@@ -1,1 +1,1 @@
-{"name":"Dewlo","short_name":"Dewlo","icons":[{"src":"/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"/icon-512.png","sizes":"512x512","type":"image/png"}],"theme_color":"#FFD23F","background_color":"#FFD23F","display":"browser"}
+{"name":"Dewlo","short_name":"Dewlo","icons":[{"src":"/icon-192.png?v=2","sizes":"192x192","type":"image/png"},{"src":"/icon-512.png?v=2","sizes":"512x512","type":"image/png"}],"theme_color":"#C6E4FF","background_color":"#C6E4FF","display":"browser"}
